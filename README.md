@@ -13,7 +13,8 @@ Interactive **Voici / JupyterLite** dashboard and collaborative **IPython** mode
 content/
   data.json                # Canonical sheet data + cached reference checks
   model.py                 # Authoritative baseline formulas (pure Python, parity-verified)
-  armada_fee_model.ipynb   # Interactive dashboard & v2 sandbox (Plotly + ipywidgets)
+  model_v2.py              # Armada v2: 50 bps deposit, coupled Hub+Treasury, safe default yield & user rebates
+  armada_fee_model.ipynb   # Interactive dashboard & v2 model (Plotly + ipywidgets)
 extract_sheet.py           # Re-extract content/data.json from the Google Sheet
 jupyter-lite.json          # JupyterLite + Pyodide config (numpy, scipy, pandas preloaded)
 pyproject.toml             # Local / Codespaces / Voici + JupyterLite build dependencies

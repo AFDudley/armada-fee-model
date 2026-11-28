@@ -27,9 +27,10 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Verify baseline model parity, cell IDs, and stripped notebook outputs
+      - name: Verify baseline & v2 models, cell IDs, and stripped notebook outputs
         run: |
           python3 content/model.py
+          python3 content/model_v2.py
           python3 - <<'PY'
           import json
           from pathlib import Path
