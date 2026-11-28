@@ -54,7 +54,29 @@ jobs:
           pip install '.[lite]'
 
       - name: Build JupyterLite site
-        run: jupyter lite build --contents content --output-dir dist
+        run: |
+          jupyter lite build --contents content --output-dir dist
+          # Redirect root directly to armada_fee_model.ipynb while keeping the
+          # #jupyter-config-data tag that child apps read via DOMParser.
+          cat > dist/index.html <<'HTML'
+          <!DOCTYPE html>
+          <html lang="en">
+          <head>
+            <meta charset="utf-8" />
+            <title>Armada Fee Model — JupyterLite</title>
+            <script id="jupyter-config-data" type="application/json" data-jupyter-lite-root=".">
+              {}
+            </script>
+            <script>
+              window.location.replace("./notebooks/index.html?path=armada_fee_model.ipynb");
+            </script>
+          </head>
+          <body>
+            <p>Opening <a href="./notebooks/index.html?path=armada_fee_model.ipynb">Armada Fee Model notebook</a>…
+            (<a href="./lab/index.html?path=armada_fee_model.ipynb">Open in JupyterLab</a>)</p>
+          </body>
+          </html>
+          HTML
 
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'
