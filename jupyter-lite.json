@@ -6,7 +6,7 @@
     "litePluginSettings": {
       "@jupyterlite/pyodide-kernel-extension:kernel": {
         "loadPyodideOptions": {
-          "packages": ["numpy", "scipy", "pandas"]
+          "packages": []
         }
       }
     }

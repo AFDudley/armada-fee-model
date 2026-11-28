@@ -16,7 +16,7 @@ content/
   model_v2.py              # Armada v2: 50 bps deposit, coupled Hub+Treasury, safe default yield & user rebates
   armada_fee_model.ipynb   # Interactive dashboard & v2 model (Plotly + ipywidgets)
 extract_sheet.py           # Re-extract content/data.json from the Google Sheet
-jupyter-lite.json          # JupyterLite + Pyodide config (numpy, scipy, pandas preloaded)
+jupyter-lite.json          # JupyterLite + Pyodide config (slim boot; zero heavy WASM preloads)
 pyproject.toml             # Local / Codespaces / Voici + JupyterLite build dependencies
 .github/workflows/deploy.yml # CI parity, cell ID & stripped-output checks + GitHub Pages deploy
 ```
