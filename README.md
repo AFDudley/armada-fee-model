@@ -2,7 +2,9 @@
 
 Collaborative **IPython / JupyterLite** model for Armada fees, built from the [Armada fee model Google Sheet](https://docs.google.com/spreadsheets/d/1adeKHXRMUu5RU7BWUQt1v36AEw3yR0HJHAbIQhU4zF8/edit?usp=sharing) (27 Nov 2026, Ethereum baselines: Railgun, Privacy Pools v1, Privacy Pools v2).
 
-- **Live browser IPython SPA (GitHub Pages):** `https://afdudley.github.io/armada-fee-model/` (opens directly into `armada_fee_model.ipynb`, or `/lab/` for full JupyterLab).
+- **Live browser IPython SPA (GitHub Pages):**
+  - Single-notebook view: https://afdudley.github.io/armada-fee-model/notebooks/index.html?path=armada_fee_model.ipynb
+  - Full JupyterLab workspace: https://afdudley.github.io/armada-fee-model/lab/index.html?path=armada_fee_model.ipynb
 - **One authoritative core:** `content/model.py` + `content/data.json` run identically in GitHub Pages (JupyterLite / Pyodide), local JupyterLab / Voilà, and GitHub Codespaces.
 
 ## Repo layout

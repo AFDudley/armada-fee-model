@@ -54,24 +54,7 @@ jobs:
           pip install '.[lite]'
 
       - name: Build JupyterLite site
-        run: |
-          jupyter lite build --contents content --output-dir dist
-          # Redirect site root directly to the single-notebook SPA view
-          cat > dist/index.html <<'HTML'
-          <!DOCTYPE html>
-          <html lang="en">
-          <head>
-            <meta charset="utf-8" />
-            <meta http-equiv="refresh" content="0; url=notebooks/index.html?path=armada_fee_model.ipynb" />
-            <link rel="canonical" href="notebooks/index.html?path=armada_fee_model.ipynb" />
-            <title>Armada Fee Model — JupyterLite</title>
-          </head>
-          <body>
-            <p>Opening <a href="notebooks/index.html?path=armada_fee_model.ipynb">Armada Fee Model notebook</a>…
-            (<a href="lab/index.html">Open full JupyterLab</a>)</p>
-          </body>
-          </html>
-          HTML
+        run: jupyter lite build --contents content --output-dir dist
 
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'
