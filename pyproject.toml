@@ -1,7 +1,7 @@
 [project]
 name = "armada-fee-model"
 version = "0.1.0"
-description = "Collaborative IPython / JupyterLite SPA for the Armada fee model"
+description = "Collaborative IPython / Voici / JupyterLite SPA for the Armada fee model"
 requires-python = ">=3.10"
 dependencies = [
     "numpy>=1.26",
@@ -18,10 +18,9 @@ dev = [
     "voila>=0.5",
 ]
 lite = [
-    "jupyterlite-core>=0.5",
-    "jupyterlite-pyodide-kernel>=0.5",
-    "jupyterlab>=4.2",
-    "notebook>=7.2",
+    "voici-core==0.10.0",
+    "jupyterlite-core==0.7.0",
+    "jupyterlite-pyodide-kernel==0.7.0",
     "ipywidgets>=8.1",
     "plotly>=5.22",
 ]
