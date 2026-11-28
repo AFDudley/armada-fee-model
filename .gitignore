@@ -1,0 +1,9 @@
+# Build outputs & caches (never commit JupyterLite build artifacts)
+_output/
+dist/
+.jupyterlite.doit.db
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
